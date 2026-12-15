@@ -119,3 +119,5 @@ body.menu-open #navshade{display:block;position:fixed;inset:0;z-index:39;backgro
 .ftile.past{opacity:.55}
 
 .shop a.amz{font-size:1.05rem;text-decoration:none}.sthead p a{margin-left:10px}
+
+.shopgrid{position:relative;z-index:2;margin:26px 0}.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.pcard{display:flex;flex-direction:column;background:#14324a;border:1px solid #2a5a7a;border-radius:12px;overflow:hidden;color:#fff;text-decoration:none}.pcard img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#fff}.pcard b{font-size:.9rem;padding:8px 10px 2px;line-height:1.25}.pcard span{color:#ffd166;font-weight:bold;padding:0 10px 10px}.pcard:hover{border-color:#ffd166}
