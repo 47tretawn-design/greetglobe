@@ -146,3 +146,4 @@ nav a.on{border-left-color:#ffd166}
 .trust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-top:16px;font-size:.9rem;opacity:.85}
 .tile{transition:transform .15s,border-color .15s}.tile:hover{transform:translateY(-3px);border-color:#ffd166}
 .pcard{transition:transform .15s}.pcard:hover{transform:translateY(-3px)}
+@media(min-width:900px){header.subhead:has(+ nav#sitenav){display:none}}
