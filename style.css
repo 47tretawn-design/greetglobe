@@ -121,3 +121,28 @@ body.menu-open #navshade{display:block;position:fixed;inset:0;z-index:39;backgro
 .shop a.amz{font-size:1.05rem;text-decoration:none}.sthead p a{margin-left:10px}
 
 .shopgrid{position:relative;z-index:2;margin:26px 0}.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.pcard{display:flex;flex-direction:column;background:#14324a;border:1px solid #2a5a7a;border-radius:12px;overflow:hidden;color:#fff;text-decoration:none}.pcard img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#fff}.pcard b{font-size:.9rem;padding:8px 10px 2px;line-height:1.25}.pcard span{color:#ffd166;font-weight:bold;padding:0 10px 10px}.pcard:hover{border-color:#ffd166}
+
+/* === 15 Dec 2026 tidy-up: slim top bar instead of red sidebar, cleaner type (Moonpig-style simplicity) === */
+body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+h1,h2,h3,.pt,.logo,nav a.navlogo{font-family:Georgia,serif}
+h2,h1.pt{font-size:1.7rem}
+section{padding:40px 20px}
+nav{background:#0b1d2e;border-right:1px solid #1f4058}
+nav a.on{border-left-color:#ffd166}
+@media(min-width:900px){
+ body{padding-left:0}#xwbar{left:50%}
+ nav{position:sticky;top:0;bottom:auto;width:auto;height:auto;flex-direction:row;align-items:center;justify-content:center;gap:4px;padding:8px 16px;overflow:visible;background:rgba(11,29,46,.97);border-right:0;border-bottom:1px solid #1f4058;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+ nav a{padding:8px 14px;border-left:0;border-radius:999px;font-weight:600;font-size:.95rem}
+ nav a:hover,nav a.on{background:#14324a}
+ nav a.navlogo{margin:0 auto 0 0;padding:6px 10px;border:0;font-size:1.2rem}
+ .subhead{padding:26px 20px 18px}
+ .subhead a.logo{display:none}
+}
+.hero{text-align:center;padding:10px 0 6px}
+.hero h1{font-size:clamp(1.8rem,5vw,2.6rem);color:#fff;line-height:1.2;margin-bottom:10px}
+.hero h1 em{color:#ffd166;font-style:normal}
+.hero p{opacity:.85;max-width:620px;margin:0 auto}
+.hero .cta{margin-top:18px}
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-top:16px;font-size:.9rem;opacity:.85}
+.tile{transition:transform .15s,border-color .15s}.tile:hover{transform:translateY(-3px);border-color:#ffd166}
+.pcard{transition:transform .15s}.pcard:hover{transform:translateY(-3px)}
